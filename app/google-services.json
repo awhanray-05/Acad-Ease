@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987027360213",
+    "project_id": "acad-ease-database",
+    "storage_bucket": "acad-ease-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987027360213:android:cd447c9f1ea9a9bd8f155c",
+        "android_client_info": {
+          "package_name": "com.example.acadease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZGIgImcmEPqbtHwX5DzyXe9qKswYcXfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
